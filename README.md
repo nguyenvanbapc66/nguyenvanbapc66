@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=3FB950&center=true&vCenter=true&width=860&lines=%24+whoami+%3E+Ba+Nguyen+Van+(Reid);Technical+Lead+%40+ICS+%E2%80%93+International+Cyber+Security;AI-native+engineering%3A+6+engineers%2C+the+output+of+15%E2%80%9320;Next.js+%C2%B7+NestJS+%C2%B7+Three.js+%C2%B7+real-time+systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=3FB950&center=true&vCenter=true&width=760&lines=%24+whoami+%3E+Ba+Nguyen+Van+(Reid);Technical+Lead+%40+ICS;AI-native%3A+6+engineers%2C+output+of+15%E2%80%9320;Next.js+%C2%B7+NestJS+%C2%B7+Three.js+%C2%B7+real-time)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=nguyenvanbapc66&style=flat-square&color=0D1117&label=Profile+views" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/nguyenvanbapc66?style=flat-square&color=0D1117&label=Followers" alt="Followers" />
