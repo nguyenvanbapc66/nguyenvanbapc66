@@ -9,18 +9,29 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nguyenvanbapc66@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/reidnguyen)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/ba.nguyen278)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ba.nguyen__)
 
 </div>
 
 ---
 
-## 👋 About
+## 💫 About Me
 
-Technical Lead at **ICS – International Cyber Security**, leading a 6-engineer team that ships web platforms and SDKs for ICS and its subsidiaries, and owning CI/CD for every project. 6+ years building with JavaScript/TypeScript, from banking (NAB) to real-time products and blockchain payments.
+🚀 Hi, I'm **Ba Nguyen Van** (Reid)!
+
+I'm a Technical Lead at **ICS – International Cyber Security**, leading a 6-engineer team that ships web platforms and SDKs for ICS and its subsidiaries, and owning CI/CD for every project. I've spent 6+ years building scalable, high-performance web applications with Next.js, React, React Native, Node.js and NestJS, from enterprise banking (NAB) to real-time products and blockchain payments.
+
+### 🔥 What I Do Best
 
 - 🤖 **AI-native engineering:** rolled out an AI-first workflow (Claude Code, Codex as an add-on) with reusable agent skills and token-saving setups, so a team of 6 delivers what used to take 15–20.
-- 🏢 **Digital twins & real-time systems:** Three.js, MQTT, WebSocket/SSE, WebRTC, computer vision at the edge.
+- 🏢 **Digital twins & real-time systems:** Three.js, MQTT, WebSocket/SSE, Socket.IO, WebRTC and computer vision at the edge, for live updates and event-driven UI.
 - 🧭 **Architecture:** system design, technology decision matrices and stack recommendations for platforms at thousands of concurrent users.
+- ⚡ **Performance optimization:** lazy loading, virtualized scrolling and smart API re-fetching (one project: ~60% faster through caching and fewer re-renders).
+- 🎨 **State management & UI/UX:** Redux Toolkit, React Query and TailwindCSS for dynamic, responsive interfaces.
+- 💳 **Blockchain & payments:** an NFT purchase system with Stripe and Solana Web3.js for fiat-to-NFT delivery.
+- 🧠 **AI products:** AI-driven hiring tools with CV matching, generated job descriptions and an in-app AI assistant.
+
+I'm always excited to explore new technologies and build impactful applications. Let's connect and collaborate! 🚀
 
 ---
 
@@ -30,7 +41,7 @@ Technical Lead at **ICS – International Cyber Security**, leading a 6-engineer
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 [ICS Digital Twin](https://digital-twin.ics.vn)
+### 🏢 [ICS Digital Twin](https://digital-twin.ics.vn/)
 Digital replica of a 5-story HQ to monitor and control every building device from one place.
 
 - Three.js 3D twin + event-driven Node.js backend (MQTT, WebSocket, SSE)
@@ -53,7 +64,7 @@ Multi-agent software delivery platform: a CTO agent, 4 PM agents and role agents
 <tr>
 <td width="50%" valign="top">
 
-### 📇 ICS CRM
+### 📇 [ICS CRM](https://crm.ics.vn/)
 Internal platform for customers, leads and sales pipelines, with role-based access and secure sessions.<br/>
 `Next.js` `NestJS` `PostgreSQL`
 
